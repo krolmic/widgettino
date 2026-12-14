@@ -22,7 +22,7 @@ Widgettino is a Claude Code plugin that turns a brief into an editable pen.dev d
   <img src="assets/readme/spots-filled.png" width="168" alt="Six saved spots with category filters, ratings and visit status">
   <img src="assets/readme/spots-detail.png" width="168" alt="Café Luise details with a four-star rating, what to order and notes">
 </p>
-<p align="center"><em>An early version of Widgettino generated these pen.dev designs for Spots in <a href="scenarios/brief/README.md#reference-images">Trial 6</a>. Photos from <a href="https://unsplash.com/license">Unsplash</a>.</em></p>
+<p align="center"><em>Widgettino generated these pen.dev designs for Spots in a trial run. Photos from <a href="https://unsplash.com/license">Unsplash</a>.</em></p>
 
 ## How it works
 
@@ -60,8 +60,6 @@ To update Widgettino, check the [changelog](CHANGELOG.md), run this in your shel
 ```sh
 claude plugin update widgettino@widgettino
 ```
-
-**Older projects** — If Widgettino finds the original plugin’s configuration folder, it stops without writing. Leave the folder name and design annotations unchanged and run the [original plugin’s help command](references/config.md).
 
 ## Commands
 
