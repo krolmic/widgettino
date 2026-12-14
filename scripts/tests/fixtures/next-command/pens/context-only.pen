@@ -1,0 +1,1 @@
+{"version":"2.21","themes":{},"imports":{},"variables":{},"children":[{"type":"frame","id":"f1","name":"Habits","context":"widgettino:{\"type\":\"widgettino.screen\",\"id\":\"habits_list\",\"route\":\"/habits\",\"state\":\"filled\"}","children":[]}]}

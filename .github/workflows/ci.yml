@@ -1,0 +1,39 @@
+name: ci
+
+on:
+  pull_request:
+  push:
+    branches:
+      - main
+
+jobs:
+  plugin-validate:
+    name: Plugin validation
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - name: Install Claude Code
+        run: npm install -g @anthropic-ai/claude-code
+      - name: Validate marketplace, plugin, skills, agents and the plugin directory checks
+        # Both commands must exit 0. --strict turns warnings into errors, and --profile
+        # directory adds the checks of the plugin directory, the catalog that plugins are
+        # submitted to, such as the README, the LICENSE and the icon. This step fails on
+        # the exit code only: a report section that a later Claude Code version adds
+        # without changing the exit code is not checked. Both targets, because older
+        # Claude Code versions check only marketplace.json when given the repo root.
+        run: |
+          claude plugin validate --strict --profile directory .
+          claude plugin validate --strict --profile directory .claude-plugin/plugin.json
+
+  script-tests:
+    name: Script tests
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.x'
+      - name: Install Pillow, which verify-compose.py and its test need
+        run: python3 -m pip install Pillow
+      - name: Run script tests
+        run: scripts/tests/run.sh

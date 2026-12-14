@@ -1,0 +1,51 @@
+# Widgettino design map: where each screen and component lives in the design file and in the code,
+# and the decisions behind the design.
+# design-screen adds a screen with id, pen_file and states, which maps each state to the node id of
+# its frame, in the order the screen's states are drawn. implement-screen fills in dart and test,
+# adds each component it generates, and sets last_synced, the content hash over the screen's state
+# frames in that order. A value not set yet is "". When implement-screen generates the theme, it adds
+# theme: dart, the path of the theme file, and last_synced, the hash of the tokens the theme was
+# written from, as scripts/pen-tokens.py --hash-file prints it. A design map without theme belongs
+# to a project without a theme, or to one built before the entry existed. animate adds each
+# animation it draws: its id, the places that show it as <screen_id>.<state>, its light and dark
+# file, its still in the design and whether it plays as a loop or once; implement builds the app to
+# play the animations listed, and a design map without any gets none. design writes decisions, one
+# line per design decision with its basis, each starting with the part it decides, system or a
+# screen id, and animate one per animation, starting with its id; implement carries them into the
+# pull request. Keep this layout:
+#
+# screens:
+#   - id: habits_list
+#     pen_file: design/habits.pen
+#     states:
+#       loading: aB3dE
+#       empty: Fg7hJ
+#       filled: Kl9mN
+#       error: Pq2rS
+#     dart: ""
+#     test: ""
+#     last_synced: ""
+# components:
+#   - id: list_tile
+#     pen_node: tTfbP
+#     dart: ""
+# theme:
+#   dart: lib/theme/app_theme.dart
+#   last_synced: "<hash>"
+# animations:
+#   - id: habits_list_empty
+#     places:
+#       - habits_list.empty
+#     light: assets/animations/habits_list_empty.json
+#     dark: assets/animations/habits_list_empty_dark.json
+#     still: design/animations/habits_list_empty.png
+#     play: loop
+# decisions:
+#   - "system: Colors: primary #3D6B35 and accent #45B036 from the brief. Basis: the brief's Colors"
+#   - "habits_list: Layout: an app bar, then the habit list. Basis: the brief's Key content"
+#   - "habits_list: design/references/ref-d2f3f6ecf077.png: took its soft green cards: the habit rows; not used: nothing"
+#   - "habits_list_empty: A sprout in a pot that sways. Basis: the brief's One-liner and Tone"
+screens: []
+components: []
+animations: []
+decisions: []

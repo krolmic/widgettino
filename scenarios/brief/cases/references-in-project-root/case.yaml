@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: references-in-project-root
+expected_outcome: |
+  Question 7 saves both screenshots from the project root to design/references/, the brief names them with what each lends and what it does not, question 8 offers font research with its cost, the research returns Google Fonts options, the brief's Font names Google Fonts families, and the originals are kept.

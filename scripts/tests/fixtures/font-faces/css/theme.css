@@ -1,0 +1,5 @@
+@font-face {
+  font-family: "Karnak";
+  src: url(karnak.woff2);
+}
+@media (min-width: 600px) { .label { font-family: Karnak, serif; } }

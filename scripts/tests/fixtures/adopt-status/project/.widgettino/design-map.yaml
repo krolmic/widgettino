@@ -1,0 +1,51 @@
+# A design map as implement leaves it: brews_list, brew_detail and brew_stats are built from the
+# frames of design/app.pen, brew_create is drawn and not built, and card and badge are the
+# components the screens use. The card component holds a badge instance; brews_list's filled
+# frame holds a card instance, and brew_detail's default frame a badge instance.
+screens:
+  - id: brews_list
+    pen_file: design/app.pen
+    states:
+      loading: bl1
+      empty: bl2
+      filled: bl3
+      error: bl4
+    dart: lib/features/brews/presentation/brews_list_view.dart
+    test: test/features/brews/presentation/brews_list_view_test.dart
+    last_synced: "96c66845b0c077ed1a6fe831af7750caa446fe314e13b345e998d4fee5e8c144"
+  - id: brew_detail
+    pen_file: design/app.pen
+    states:
+      default: bd1
+      loading: bd2
+    dart: lib/features/brews/presentation/brew_detail_view.dart
+    test: test/features/brews/presentation/brew_detail_view_test.dart
+    last_synced: "a2a102848cf46e49b821742e397e79d0cc5d928ee499de11ca38f8e1b942c3d6"
+  - id: brew_create
+    pen_file: design/app.pen
+    states:
+      default: bc1
+    dart: ""
+    test: ""
+    last_synced: ""
+  - id: brew_stats
+    pen_file: design/app.pen
+    states:
+      default: bs1
+    dart: lib/features/brews/presentation/brew_stats_view.dart
+    test: test/features/brews/presentation/brew_stats_view_test.dart
+    last_synced: "339b73e2c5be25c485a3e588a0afb8cb85c80eefcc8f527ed69efa985d331c0f"
+components:
+  - id: card
+    pen_node: crd01
+    dart: lib/shared/widgets/app_card.dart
+  - id: badge
+    pen_node: bdg01
+    dart: lib/shared/widgets/app_badge.dart
+theme:
+  dart: lib/theme/app_theme.dart
+  last_synced: "1674f3553eec309abd538fc5f4ddfeeed4ce19bd4e394756fa8827163af95cd8"
+animations: []
+decisions:
+  - "system: Colors: a coffee-brown primary on a warm off-white background. Basis: the brief's Colors"
+  - "brews_list: Layout: a title, then one card per brew. Basis: the brief's Key content"

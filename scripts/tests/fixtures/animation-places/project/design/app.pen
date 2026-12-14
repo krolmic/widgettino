@@ -1,0 +1,513 @@
+{
+  "version": "2.22",
+  "themes": {
+    "mode": [
+      "light",
+      "dark"
+    ]
+  },
+  "variables": {
+    "--background": {
+      "type": "color",
+      "value": [
+        {
+          "value": "#F4ECE1",
+          "theme": {
+            "mode": "light"
+          }
+        },
+        {
+          "value": "#1A130E",
+          "theme": {
+            "mode": "dark"
+          }
+        }
+      ]
+    },
+    "--foreground": {
+      "type": "color",
+      "value": [
+        {
+          "value": "#2B1D14",
+          "theme": {
+            "mode": "light"
+          }
+        },
+        {
+          "value": "#F5EBDD",
+          "theme": {
+            "mode": "dark"
+          }
+        }
+      ]
+    },
+    "--muted": {
+      "type": "color",
+      "value": [
+        {
+          "value": "#EADFD0",
+          "theme": {
+            "mode": "light"
+          }
+        },
+        {
+          "value": "#33271E",
+          "theme": {
+            "mode": "dark"
+          }
+        }
+      ]
+    },
+    "--primary": {
+      "type": "color",
+      "value": [
+        {
+          "value": "#6B4226",
+          "theme": {
+            "mode": "light"
+          }
+        },
+        {
+          "value": "#CA9068",
+          "theme": {
+            "mode": "dark"
+          }
+        }
+      ]
+    },
+    "--radius-pill": {
+      "type": "number",
+      "value": 999
+    },
+    "--font-size-title": {
+      "type": "number",
+      "value": 20
+    },
+    "--font-primary": {
+      "type": "string",
+      "value": "Fraunces"
+    }
+  },
+  "children": [
+    {
+      "type": "frame",
+      "id": "btn01",
+      "name": "Button",
+      "reusable": true,
+      "metadata": {
+        "type": "widgettino.component",
+        "id": "button",
+        "dart": "AppButton"
+      },
+      "children": [
+        {
+          "type": "text",
+          "id": "btn01t",
+          "name": "Label",
+          "content": "Log first brew",
+          "fill": "$--foreground",
+          "fontFamily": "$--font-primary",
+          "fontSize": "$--font-size-title"
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "emp01",
+      "name": "Empty state",
+      "reusable": true,
+      "metadata": {
+        "type": "widgettino.component",
+        "id": "empty_state",
+        "dart": "AppEmptyState"
+      },
+      "children": [
+        {
+          "type": "frame",
+          "id": "emp01i",
+          "name": "Illustration",
+          "width": 72,
+          "height": 72,
+          "fill": "$--muted",
+          "cornerRadius": "$--radius-pill",
+          "children": [
+            {
+              "type": "icon",
+              "id": "emp01c",
+              "name": "Icon",
+              "width": 32,
+              "height": 32,
+              "icon": "coffee",
+              "library": "lucide",
+              "fill": "$--primary"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "id": "emp01t",
+          "name": "Title",
+          "content": "No brews yet",
+          "fill": "$--foreground",
+          "fontFamily": "$--font-primary",
+          "fontSize": "$--font-size-title"
+        },
+        {
+          "type": "ref",
+          "id": "emp01a",
+          "ref": "btn01",
+          "name": "Action"
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "bl1",
+      "name": "Screen/brews_list/loading",
+      "width": 390,
+      "height": 844,
+      "clip": true,
+      "layout": "vertical",
+      "fill": "$--background",
+      "metadata": {
+        "type": "widgettino.screen",
+        "id": "brews_list",
+        "route": "/brews",
+        "state": "loading"
+      },
+      "children": [
+        {
+          "type": "frame",
+          "id": "bl1c",
+          "name": "Content",
+          "layout": "vertical",
+          "width": "fill_container",
+          "height": "fill_container",
+          "children": []
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "bl2",
+      "name": "Screen/brews_list/empty",
+      "width": 390,
+      "height": 844,
+      "clip": true,
+      "layout": "vertical",
+      "fill": "$--background",
+      "metadata": {
+        "type": "widgettino.screen",
+        "id": "brews_list",
+        "route": "/brews",
+        "state": "empty"
+      },
+      "children": [
+        {
+          "type": "frame",
+          "id": "bl2c",
+          "name": "Content",
+          "layout": "vertical",
+          "width": "fill_container",
+          "height": "fill_container",
+          "children": [
+            {
+              "type": "ref",
+              "id": "bl2e",
+              "ref": "emp01",
+              "name": "No brews empty state",
+              "width": "fill_container",
+              "descendants": {
+                "emp01t": {
+                  "content": "No brews yet"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "bl3",
+      "name": "Screen/brews_list/filled",
+      "width": 390,
+      "height": 844,
+      "clip": true,
+      "layout": "vertical",
+      "fill": "$--background",
+      "metadata": {
+        "type": "widgettino.screen",
+        "id": "brews_list",
+        "route": "/brews",
+        "state": "filled"
+      },
+      "children": [
+        {
+          "type": "frame",
+          "id": "bl3c",
+          "name": "Content",
+          "layout": "vertical",
+          "width": "fill_container",
+          "height": "fill_container",
+          "children": [
+            {
+              "type": "text",
+              "id": "bl3t",
+              "name": "Brew",
+              "content": "Morning V60",
+              "fill": "$--foreground",
+              "fontFamily": "$--font-primary",
+              "fontSize": "$--font-size-title"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "bl4",
+      "name": "Screen/brews_list/error",
+      "width": 390,
+      "height": 844,
+      "clip": true,
+      "layout": "vertical",
+      "fill": "$--background",
+      "metadata": {
+        "type": "widgettino.screen",
+        "id": "brews_list",
+        "route": "/brews",
+        "state": "error"
+      },
+      "children": [
+        {
+          "type": "frame",
+          "id": "bl4c",
+          "name": "Content",
+          "layout": "vertical",
+          "width": "fill_container",
+          "height": "fill_container",
+          "children": [
+            {
+              "type": "ref",
+              "id": "bl4e",
+              "ref": "emp01",
+              "name": "Load error message",
+              "width": "fill_container",
+              "descendants": {
+                "emp01t": {
+                  "content": "Couldn't load your brews"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "be1",
+      "name": "Screen/beans_list/loading",
+      "width": 390,
+      "height": 844,
+      "clip": true,
+      "layout": "vertical",
+      "fill": "$--background",
+      "metadata": {
+        "type": "widgettino.screen",
+        "id": "beans_list",
+        "route": "/beans",
+        "state": "loading"
+      },
+      "children": [
+        {
+          "type": "frame",
+          "id": "be1c",
+          "name": "Content",
+          "layout": "vertical",
+          "width": "fill_container",
+          "height": "fill_container",
+          "children": []
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "be2",
+      "name": "Screen/beans_list/empty",
+      "width": 390,
+      "height": 844,
+      "clip": true,
+      "layout": "vertical",
+      "fill": "$--background",
+      "metadata": {
+        "type": "widgettino.screen",
+        "id": "beans_list",
+        "route": "/beans",
+        "state": "empty"
+      },
+      "children": [
+        {
+          "type": "frame",
+          "id": "be2c",
+          "name": "Content",
+          "layout": "vertical",
+          "width": "fill_container",
+          "height": "fill_container",
+          "children": [
+            {
+              "type": "ref",
+              "id": "be2e",
+              "ref": "emp01",
+              "name": "No beans empty state",
+              "width": "fill_container",
+              "descendants": {
+                "emp01t": {
+                  "content": "No beans yet"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "be3",
+      "name": "Screen/beans_list/filled",
+      "width": 390,
+      "height": 844,
+      "clip": true,
+      "layout": "vertical",
+      "fill": "$--background",
+      "metadata": {
+        "type": "widgettino.screen",
+        "id": "beans_list",
+        "route": "/beans",
+        "state": "filled"
+      },
+      "children": [
+        {
+          "type": "frame",
+          "id": "be3c",
+          "name": "Content",
+          "layout": "vertical",
+          "width": "fill_container",
+          "height": "fill_container",
+          "children": [
+            {
+              "type": "text",
+              "id": "be3t",
+              "name": "Bean",
+              "content": "Ethiopia Guji",
+              "fill": "$--foreground",
+              "fontFamily": "$--font-primary",
+              "fontSize": "$--font-size-title"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "be4",
+      "name": "Screen/beans_list/error",
+      "width": 390,
+      "height": 844,
+      "clip": true,
+      "layout": "vertical",
+      "fill": "$--background",
+      "metadata": {
+        "type": "widgettino.screen",
+        "id": "beans_list",
+        "route": "/beans",
+        "state": "error"
+      },
+      "children": [
+        {
+          "type": "frame",
+          "id": "be4c",
+          "name": "Content",
+          "layout": "vertical",
+          "width": "fill_container",
+          "height": "fill_container",
+          "children": [
+            {
+              "type": "text",
+              "id": "be4t",
+              "name": "Message",
+              "content": "Couldn't load your beans",
+              "fill": "$--foreground",
+              "fontFamily": "$--font-primary",
+              "fontSize": "$--font-size-title"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "bd1",
+      "name": "Screen/brew_detail/default",
+      "width": 390,
+      "height": 844,
+      "clip": true,
+      "layout": "vertical",
+      "fill": "$--background",
+      "metadata": {
+        "type": "widgettino.screen",
+        "id": "brew_detail",
+        "route": "/brews/:id",
+        "state": "default"
+      },
+      "children": [
+        {
+          "type": "frame",
+          "id": "bd1c",
+          "name": "Content",
+          "layout": "vertical",
+          "width": "fill_container",
+          "height": "fill_container",
+          "children": [
+            {
+              "type": "text",
+              "id": "bd1t",
+              "name": "Title",
+              "content": "Morning V60",
+              "fill": "$--foreground",
+              "fontFamily": "$--font-primary",
+              "fontSize": "$--font-size-title"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "bd2",
+      "name": "Screen/brew_detail/loading",
+      "width": 390,
+      "height": 844,
+      "clip": true,
+      "layout": "vertical",
+      "fill": "$--background",
+      "metadata": {
+        "type": "widgettino.screen",
+        "id": "brew_detail",
+        "route": "/brews/:id",
+        "state": "loading"
+      },
+      "children": [
+        {
+          "type": "frame",
+          "id": "bd2c",
+          "name": "Content",
+          "layout": "vertical",
+          "width": "fill_container",
+          "height": "fill_container",
+          "children": []
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "version": "2.26",
+  "children": [
+    {
+      "type": "page",
+      "id": "page",
+      "name": "Marketplace icon",
+      "children": [
+        {
+          "type": "frame",
+          "id": "rvqKQ",
+          "x": 0,
+          "y": 0,
+          "name": "Widgettino",
+          "reusable": true,
+          "clip": true,
+          "width": 1024,
+          "height": 1024,
+          "fill": "#5233DF",
+          "cornerRadius": 230,
+          "layout": "none",
+          "children": [
+            {
+              "type": "path",
+              "id": "HO4EG",
+              "x": 144,
+              "y": 276,
+              "name": "W",
+              "geometry": "M144 276h58c67 0 102 31 114 93l40 216 75-126q13-23 39-23h84q26 0 39 23l75 126 40-216c12-62 47-93 114-93h58l-94 431c-13 59-50 89-109 89-49 0-75-22-103-72l-62-110-62 110c-28 50-54 72-103 72-59 0-96-30-109-89z",
+              "viewBox": [
+                144,
+                276,
+                736,
+                520
+              ],
+              "fill": "#FFFDF6",
+              "width": 736,
+              "height": 520
+            },
+            {
+              "type": "rectangle",
+              "cornerRadius": 44,
+              "id": "b0M5J",
+              "x": 452.603,
+              "y": 173.121,
+              "name": "i dot · widget tile",
+              "rotation": -14.999999999999998,
+              "fill": "#FFC133",
+              "width": 168,
+              "height": 168
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: demo-brews
+expected_outcome: |
+  On the main branch of a private Widgettino test copy, after init, brief and design, animate lists the two animations of the coffee journal with their time and cost, the user confirms once, and animate draws the animation of brews_list's empty state and the error animation, shows their stills in the two frames, saves the design and records both in the design map.

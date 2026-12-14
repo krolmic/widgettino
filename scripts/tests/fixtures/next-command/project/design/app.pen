@@ -1,0 +1,15 @@
+{
+  "version": "2.21",
+  "themes": {},
+  "imports": {},
+  "variables": {},
+  "children": [
+    {
+      "type": "frame",
+      "id": "f1",
+      "name": "Screen/habits_list/filled",
+      "metadata": {"type": "widgettino.screen", "id": "habits_list", "route": "/habits", "state": "filled"},
+      "children": []
+    }
+  ]
+}

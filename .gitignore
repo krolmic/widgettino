@@ -1,0 +1,8 @@
+# Written by other plugins' hooks and by local permission approvals; not part of Widgettino.
+.claude/metrics/
+.claude/settings.local.json
+
+# Raw scenario runs. Each iteration's benchmark.md is committed as the record that cost lines cite.
+scenarios/*/iteration-*/*
+!scenarios/*/iteration-*/benchmark.md
+__pycache__/

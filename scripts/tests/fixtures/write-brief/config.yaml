@@ -1,0 +1,12 @@
+# Widgettino project config, written once by /widgettino:init. Every other command reads it first.
+version: 1
+architecture: bloc  # bloc | mvvm_provider; implement supports bloc only
+router: go_router  # go_router | auto_route | navigator; implement supports go_router only
+design:
+  file: design/habits.pen
+  pen_schema_version: "2.20"
+flutter:
+  min_sdk: "3.47.6"
+git:
+  commit_per_task: true
+  open_pr: true

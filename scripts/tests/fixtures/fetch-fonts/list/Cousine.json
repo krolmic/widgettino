@@ -1,0 +1,30 @@
+)]}'
+{
+  "zipName": "Cousine.zip",
+  "manifest": {
+    "files": [
+      {
+        "filename": "OFL.txt",
+        "contents": "Copyright 2026 The Cousine Project Authors (https://github.com/googlefonts/cousine)\r\n\r\nThis Font Software is licensed under the SIL Open Font License, Version 1.1.\r\n"
+      }
+    ],
+    "fileRefs": [
+      {
+        "filename": "Cousine-Regular.ttf",
+        "url": "https://fonts.gstatic.com/s/cousine/v1/Cousine-Regular.ttf"
+      },
+      {
+        "filename": "Cousine-Italic.ttf",
+        "url": "https://fonts.gstatic.com/s/cousine/v1/Cousine-Italic.ttf"
+      },
+      {
+        "filename": "Cousine-Bold.ttf",
+        "url": "https://fonts.gstatic.com/s/cousine/v1/Cousine-Bold.ttf"
+      },
+      {
+        "filename": "Cousine-BoldItalic.ttf",
+        "url": "https://fonts.gstatic.com/s/cousine/v1/Cousine-BoldItalic.ttf"
+      }
+    ]
+  }
+}

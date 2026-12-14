@@ -1,0 +1,17 @@
+{
+  "version": "2.21",
+  "themes": {},
+  "imports": {},
+  "variables": {},
+  "children": [
+    {
+      "type": "frame",
+      "id": "c1",
+      "name": "Button",
+      "reusable": true,
+      "metadata": {"type": "widgettino.component", "id": "app_button", "dart": "AppButton"},
+      "children": []
+    },
+    {"type": "frame", "id": "f1", "name": "Home", "children": []}
+  ]
+}

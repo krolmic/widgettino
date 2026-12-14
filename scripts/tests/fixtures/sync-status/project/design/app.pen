@@ -1,0 +1,459 @@
+{
+  "version": "2.26",
+  "themes": {
+    "mode": [
+      "light",
+      "dark"
+    ]
+  },
+  "variables": {
+    "--background": {
+      "type": "color",
+      "value": [
+        {
+          "value": "#F2F4F1",
+          "theme": {
+            "mode": "light"
+          }
+        },
+        {
+          "value": "#0F140F",
+          "theme": {
+            "mode": "dark"
+          }
+        }
+      ]
+    },
+    "--card": {
+      "type": "color",
+      "value": [
+        {
+          "value": "#FFFFFF",
+          "theme": {
+            "mode": "light"
+          }
+        },
+        {
+          "value": "#182018",
+          "theme": {
+            "mode": "dark"
+          }
+        }
+      ]
+    },
+    "--foreground": {
+      "type": "color",
+      "value": [
+        {
+          "value": "#18261A",
+          "theme": {
+            "mode": "light"
+          }
+        },
+        {
+          "value": "#E7EDE5",
+          "theme": {
+            "mode": "dark"
+          }
+        }
+      ]
+    },
+    "--font-primary": {
+      "type": "string",
+      "value": "Fraunces"
+    },
+    "--font-secondary": {
+      "type": "string",
+      "value": "Inter"
+    },
+    "--space-l": {
+      "type": "number",
+      "value": 16
+    },
+    "--font-size-title": {
+      "type": "number",
+      "value": 20
+    }
+  },
+  "children": [
+    {
+      "type": "page",
+      "id": "pg1",
+      "name": "Page 1",
+      "children": [
+        {
+          "type": "frame",
+          "id": "btn01",
+          "name": "Button",
+          "x": 0,
+          "y": 0,
+          "reusable": true,
+          "metadata": {
+            "type": "widgettino.component",
+            "id": "button",
+            "dart": "AppButton"
+          },
+          "fill": "$--card",
+          "children": [
+            {
+              "type": "text",
+              "id": "btn01t",
+              "name": "Label",
+              "content": "Button",
+              "fill": "$--foreground"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "inp01",
+          "name": "Text input",
+          "x": 400,
+          "y": 0,
+          "reusable": true,
+          "metadata": {
+            "type": "widgettino.component",
+            "id": "text_input",
+            "dart": "AppTextField"
+          },
+          "fill": "$--card",
+          "children": [
+            {
+              "type": "text",
+              "id": "inp01t",
+              "name": "Label",
+              "content": "Text input",
+              "fill": "$--foreground"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "crd01",
+          "name": "Card",
+          "x": 800,
+          "y": 0,
+          "reusable": true,
+          "metadata": {
+            "type": "widgettino.component",
+            "id": "card",
+            "dart": "AppCard"
+          },
+          "fill": "$--card",
+          "children": [
+            {
+              "type": "text",
+              "id": "crd01t",
+              "name": "Label",
+              "content": "Card",
+              "fill": "$--foreground"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "bar01",
+          "name": "App bar",
+          "x": 1200,
+          "y": 0,
+          "reusable": true,
+          "metadata": {
+            "type": "widgettino.component",
+            "id": "app_bar",
+            "dart": "AppTopBar"
+          },
+          "fill": "$--card",
+          "children": [
+            {
+              "type": "text",
+              "id": "bar01t",
+              "name": "Label",
+              "content": "App bar",
+              "fill": "$--foreground"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "til01",
+          "name": "List tile",
+          "x": 1600,
+          "y": 0,
+          "reusable": true,
+          "metadata": {
+            "type": "widgettino.component",
+            "id": "list_tile",
+            "dart": "AppListTile"
+          },
+          "fill": "$--card",
+          "children": [
+            {
+              "type": "text",
+              "id": "til01t",
+              "name": "Label",
+              "content": "List tile",
+              "fill": "$--foreground"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "emp01",
+          "name": "Empty state",
+          "x": 2000,
+          "y": 0,
+          "reusable": true,
+          "metadata": {
+            "type": "widgettino.component",
+            "id": "empty_state",
+            "dart": "AppEmptyState"
+          },
+          "fill": "$--card",
+          "children": [
+            {
+              "type": "text",
+              "id": "emp01t",
+              "name": "Label",
+              "content": "Empty state",
+              "fill": "$--foreground"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "bl1",
+          "name": "Screen/brews_list/loading",
+          "x": 0,
+          "y": 400,
+          "width": 390,
+          "height": 844,
+          "clip": true,
+          "layout": "vertical",
+          "fill": "$--background",
+          "metadata": {
+            "type": "widgettino.screen",
+            "id": "brews_list",
+            "route": "/brews",
+            "state": "loading"
+          },
+          "children": [
+            {
+              "type": "ref",
+              "id": "bl1b",
+              "ref": "bar01",
+              "name": "App bar",
+              "width": "fill_container"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "bl2",
+          "name": "Screen/brews_list/empty",
+          "x": 470,
+          "y": 400,
+          "width": 390,
+          "height": 844,
+          "clip": true,
+          "layout": "vertical",
+          "fill": "$--background",
+          "metadata": {
+            "type": "widgettino.screen",
+            "id": "brews_list",
+            "route": "/brews",
+            "state": "empty"
+          },
+          "children": [
+            {
+              "type": "ref",
+              "id": "bl2b",
+              "ref": "bar01",
+              "name": "App bar",
+              "width": "fill_container"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "bl3",
+          "name": "Screen/brews_list/filled",
+          "x": 940,
+          "y": 400,
+          "width": 390,
+          "height": 844,
+          "clip": true,
+          "layout": "vertical",
+          "fill": "$--background",
+          "metadata": {
+            "type": "widgettino.screen",
+            "id": "brews_list",
+            "route": "/brews",
+            "state": "filled"
+          },
+          "children": [
+            {
+              "type": "ref",
+              "id": "bl3b",
+              "ref": "bar01",
+              "name": "App bar",
+              "width": "fill_container"
+            },
+            {
+              "type": "text",
+              "id": "bl3t",
+              "name": "Brew",
+              "content": "Morning V60",
+              "fontFamily": "$--font-primary",
+              "fontSize": "$--font-size-title",
+              "fontWeight": "600",
+              "fill": "$--foreground"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "bl4",
+          "name": "Screen/brews_list/error",
+          "x": 1410,
+          "y": 400,
+          "width": 390,
+          "height": 844,
+          "clip": true,
+          "layout": "vertical",
+          "fill": "$--background",
+          "metadata": {
+            "type": "widgettino.screen",
+            "id": "brews_list",
+            "route": "/brews",
+            "state": "error"
+          },
+          "children": [
+            {
+              "type": "ref",
+              "id": "bl4b",
+              "ref": "bar01",
+              "name": "App bar",
+              "width": "fill_container"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "bd1",
+          "name": "Screen/brew_detail/default",
+          "x": 1880,
+          "y": 400,
+          "width": 390,
+          "height": 844,
+          "clip": true,
+          "layout": "vertical",
+          "fill": "$--background",
+          "metadata": {
+            "type": "widgettino.screen",
+            "id": "brew_detail",
+            "route": "/brews/:id",
+            "state": "default"
+          },
+          "children": [
+            {
+              "type": "ref",
+              "id": "bd1b",
+              "ref": "bar01",
+              "name": "App bar",
+              "width": "fill_container"
+            },
+            {
+              "type": "text",
+              "id": "bd1t",
+              "name": "Notes",
+              "content": "Bright, with a clean finish",
+              "fontFamily": "$--font-secondary",
+              "fill": "$--foreground"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "bd2",
+          "name": "Screen/brew_detail/loading",
+          "x": 2350,
+          "y": 400,
+          "width": 390,
+          "height": 844,
+          "clip": true,
+          "layout": "vertical",
+          "fill": "$--background",
+          "metadata": {
+            "type": "widgettino.screen",
+            "id": "brew_detail",
+            "route": "/brews/:id",
+            "state": "loading"
+          },
+          "children": [
+            {
+              "type": "ref",
+              "id": "bd2b",
+              "ref": "bar01",
+              "name": "App bar",
+              "width": "fill_container"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "bc1",
+          "name": "Screen/brew_create/default",
+          "x": 2000,
+          "y": 1400,
+          "width": 390,
+          "height": 844,
+          "clip": true,
+          "layout": "vertical",
+          "fill": "$--background",
+          "metadata": {
+            "type": "widgettino.screen",
+            "id": "brew_create",
+            "route": "/brews/new",
+            "state": "default"
+          },
+          "children": [
+            {
+              "type": "ref",
+              "id": "bc1b",
+              "ref": "bar01",
+              "name": "App bar",
+              "width": "fill_container"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "bc2",
+          "name": "Screen/brew_create/invalid",
+          "x": 2450,
+          "y": 1400,
+          "width": 390,
+          "height": 844,
+          "clip": true,
+          "layout": "vertical",
+          "fill": "$--background",
+          "metadata": {
+            "type": "widgettino.screen",
+            "id": "brew_create",
+            "route": "/brews/new",
+            "state": "invalid"
+          },
+          "children": [
+            {
+              "type": "ref",
+              "id": "bc2b",
+              "ref": "bar01",
+              "name": "App bar",
+              "width": "fill_container"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+)]}'
+{
+  "zipName": "Lobster.zip",
+  "manifest": {
+    "files": [
+      {
+        "filename": "OFL.txt",
+        "contents": "Copyright 2010 The Lobster Project Authors (https://github.com/impallari/The-Lobster-Font), with Reserved Font Name \"Lobster\".\r\n\r\nThis Font Software is licensed under the SIL Open Font License, Version 1.1.\r\n"
+      }
+    ],
+    "fileRefs": [
+      {
+        "filename": "Lobster-Regular.ttf",
+        "url": "https://fonts.gstatic.com/s/lobster/v1/Lobster-Regular.ttf"
+      }
+    ]
+  }
+}

@@ -1,0 +1,50 @@
+)]}'
+{
+  "zipName": "Fraunces.zip",
+  "manifest": {
+    "files": [
+      {
+        "filename": "OFL.txt",
+        "contents": "Copyright 2018 The Fraunces Project Authors (https://github.com/undercasetype/Fraunces)\r\n\r\nThis Font Software is licensed under the SIL Open Font License, Version 1.1.\r\n"
+      },
+      {
+        "filename": "README.txt",
+        "contents": "Fraunces test fixture. Ignore this file when saving the license.\n"
+      }
+    ],
+    "fileRefs": [
+      {
+        "filename": "static/Fraunces_72pt-Regular.ttf",
+        "url": "https://fonts.gstatic.com/s/fraunces/v1/static-Fraunces_72pt-Regular.ttf"
+      },
+      {
+        "filename": "static/Fraunces_72pt-SemiBold.ttf",
+        "url": "https://fonts.gstatic.com/s/fraunces/v1/static-Fraunces_72pt-SemiBold.ttf"
+      },
+      {
+        "filename": "static/Fraunces_72pt_Soft-Regular.ttf",
+        "url": "https://fonts.gstatic.com/s/fraunces/v1/static-Fraunces_72pt_Soft-Regular.ttf"
+      },
+      {
+        "filename": "static/Fraunces_72pt_Soft-SemiBold.ttf",
+        "url": "https://fonts.gstatic.com/s/fraunces/v1/static-Fraunces_72pt_Soft-SemiBold.ttf"
+      },
+      {
+        "filename": "static/Fraunces_72pt_SuperSoft-Regular.ttf",
+        "url": "https://fonts.gstatic.com/s/fraunces/v1/static-Fraunces_72pt_SuperSoft-Regular.ttf"
+      },
+      {
+        "filename": "static/Fraunces_72pt_SuperSoft-SemiBold.ttf",
+        "url": "https://fonts.gstatic.com/s/fraunces/v1/static-Fraunces_72pt_SuperSoft-SemiBold.ttf"
+      },
+      {
+        "filename": "Fraunces-VariableFont_SOFT,WONK,opsz,wght.ttf",
+        "url": "https://fonts.gstatic.com/s/fraunces/v1/Fraunces-VariableFont.ttf"
+      },
+      {
+        "filename": "Fraunces-Italic-VariableFont_SOFT,WONK,opsz,wght.ttf",
+        "url": "https://fonts.gstatic.com/s/fraunces/v1/Fraunces-Italic-VariableFont.ttf"
+      }
+    ]
+  }
+}

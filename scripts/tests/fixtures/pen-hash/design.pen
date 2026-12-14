@@ -1,0 +1,146 @@
+{
+  "version": "2.21",
+  "children": [
+    {
+      "type": "frame",
+      "id": "btn01",
+      "x": 0,
+      "y": 0,
+      "name": "Button",
+      "reusable": true,
+      "metadata": {
+        "type": "widgettino.component",
+        "id": "button",
+        "dart": "AppButton"
+      },
+      "height": 48,
+      "fill": "$--primary",
+      "cornerRadius": "$--radius-pill",
+      "padding": [
+        0,
+        "$--space-l"
+      ],
+      "children": [
+        {
+          "type": "text",
+          "id": "btn02",
+          "name": "Label",
+          "fill": "$--primary-foreground",
+          "content": "Add habit",
+          "fontFamily": "$--font-primary",
+          "fontSize": "$--font-size-label",
+          "fontWeight": "600"
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "scr10",
+      "x": 0,
+      "y": 200,
+      "name": "Screen/habits_list/filled",
+      "clip": true,
+      "width": 390,
+      "height": 844,
+      "fill": "$--background",
+      "layout": "vertical",
+      "metadata": {
+        "type": "widgettino.screen",
+        "id": "habits_list",
+        "route": "/habits",
+        "state": "filled"
+      },
+      "children": [
+        {
+          "type": "frame",
+          "id": "scr11",
+          "name": "Content",
+          "width": "fill_container",
+          "layout": "vertical",
+          "gap": "$--space-m",
+          "children": [
+            {
+              "type": "text",
+              "id": "scr12",
+              "name": "Title",
+              "fill": "$--foreground",
+              "content": "Today",
+              "fontFamily": "$--font-primary",
+              "fontSize": "$--font-size-title"
+            },
+            {
+              "type": "ref",
+              "id": "scr13",
+              "ref": "btn01",
+              "name": "Add button",
+              "context": "widgettino:{\"type\":\"widgettino.action\",\"action\":\"navigate\",\"target\":\"habit_create\",\"event\":\"AddHabitTapped\"}",
+              "descendants": {
+                "btn02": {
+                  "content": "Add your first habit"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "scr20",
+      "x": 470,
+      "y": 200,
+      "name": "Screen/habits_list/empty",
+      "clip": true,
+      "width": 390,
+      "height": 844,
+      "fill": "$--background",
+      "layout": "vertical",
+      "metadata": {
+        "type": "widgettino.screen",
+        "id": "habits_list",
+        "route": "/habits",
+        "state": "empty"
+      },
+      "children": [
+        {
+          "type": "text",
+          "id": "scr21",
+          "name": "Title",
+          "fill": "$--foreground",
+          "content": "No habits yet",
+          "fontFamily": "$--font-primary",
+          "fontSize": "$--font-size-title"
+        }
+      ]
+    }
+  ],
+  "themes": {
+    "mode": [
+      "light",
+      "dark"
+    ]
+  },
+  "variables": {
+    "--primary": {
+      "type": "color",
+      "value": [
+        {
+          "value": "#3D6B35",
+          "theme": {
+            "mode": "light"
+          }
+        },
+        {
+          "value": "#8BC17F",
+          "theme": {
+            "mode": "dark"
+          }
+        }
+      ]
+    },
+    "--space-l": {
+      "type": "number",
+      "value": 16
+    }
+  }
+}

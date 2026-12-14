@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: defaults-no-research
+expected_outcome: |
+  Replying defaults at question 1 writes a valid brief without any font research, web search or subagent, with a font that exists on Google Fonts.

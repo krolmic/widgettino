@@ -1,0 +1,37 @@
+{
+  "version": "2.22",
+  "children": [
+    {
+      "type": "frame",
+      "id": "tile",
+      "name": "List tile",
+      "reusable": true,
+      "children": [
+        {"type": "icon", "id": "tileIcon", "name": "Icon", "library": "lucide", "icon": "check", "width": 20, "height": 20},
+        {"type": "frame", "id": "trail", "name": "Trailing", "children": [
+          {"type": "icon", "id": "trailIcon", "name": "Chevron", "library": "feather", "icon": "chevron-right", "width": 24, "height": 24}
+        ]}
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "screen",
+      "name": "Screen/habits_list/filled",
+      "children": [
+        {"type": "icon", "id": "add", "name": "Add", "library": "lucide", "icon": "plus", "width": 24, "height": 24},
+        {"type": "icon", "id": "add2", "name": "Add again", "library": "lucide", "icon": "plus", "width": 20, "height": 20},
+        {"type": "icon", "id": "noLibrary", "name": "Book", "icon": "book-open", "width": 20, "height": 20},
+        {"type": "ref", "id": "row1", "ref": "tile", "descendants": {"tileIcon": {"icon": "sprout"}}},
+        {"type": "ref", "id": "row2", "ref": "tile", "descendants": {
+          "trail": {"type": "frame", "id": "own", "children": [
+            {"type": "icon", "id": "ownIcon", "library": "lucide", "icon": "footprints", "width": 24, "height": 24}
+          ]}
+        }},
+        {"type": "ref", "id": "row3", "ref": "tile", "descendants": {"tileIcon": {"icon": "not-an-icon"}}},
+        {"type": "ref", "id": "row4", "ref": "tile", "descendants": {"trailIcon": {"library": "lucide", "icon": "check"}}},
+        {"type": "icon", "id": "bound", "name": "Bound", "library": "lucide", "icon": "$--icon-name", "width": 20, "height": 20},
+        {"type": "text", "id": "label", "content": "plus"}
+      ]
+    }
+  ]
+}

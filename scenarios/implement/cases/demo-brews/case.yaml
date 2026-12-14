@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: demo-brews
+expected_outcome: |
+  On the bloc branch of a private Widgettino test copy, after init, brief, design and animate on main, implement proposes the runs with the data contract, the user confirms once, and each later run is a fresh invocation of the same command. The last run opens the pull request, or writes its body to .widgettino/pr-body.md without gh, with a verdict and a side-by-side image for each of the eight states.

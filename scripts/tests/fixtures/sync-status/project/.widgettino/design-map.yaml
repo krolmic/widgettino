@@ -1,0 +1,38 @@
+# A design map as implement leaves it: brews_list and brew_detail are built from the frames
+# of design/app.pen, brew_create is drawn and not built, and the theme is written from the
+# design file's tokens.
+screens:
+  - id: brews_list
+    pen_file: design/app.pen
+    states:
+      loading: bl1
+      empty: bl2
+      filled: bl3
+      error: bl4
+    dart: lib/features/brews/presentation/brews_list_view.dart
+    test: test/features/brews/presentation/brews_list_view_test.dart
+    last_synced: "0d2743191b5432cc18b1c4f440b2ce698ff87fb6e63cc48d47aa1fa6098e559f"
+  - id: brew_detail
+    pen_file: design/app.pen
+    states:
+      default: bd1
+      loading: bd2
+    dart: lib/features/brews/presentation/brew_detail_view.dart
+    test: test/features/brews/presentation/brew_detail_view_test.dart
+    last_synced: "ad6ca03d894a93fa233b328c4bbb66119b8b55b9f66d402c75467bdacaf72062"
+  - id: brew_create
+    pen_file: design/app.pen
+    states:
+      default: bc1
+      invalid: bc2
+    dart: ""
+    test: ""
+    last_synced: ""
+components: []
+theme:
+  dart: lib/theme/app_theme.dart
+  last_synced: "78d734ef1e8adcdd5a3c50a0e647aff7928b7dac866336009ba99d5d36461cd6"
+animations: []
+decisions:
+  - "system: Colors: a green primary on an off-white background. Basis: the brief's Colors"
+  - "brews_list: Layout: an app bar, then the brews. Basis: the brief's Key content"

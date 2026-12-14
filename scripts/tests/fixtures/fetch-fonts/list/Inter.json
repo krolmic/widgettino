@@ -1,0 +1,50 @@
+)]}'
+{
+  "zipName": "Inter.zip",
+  "manifest": {
+    "files": [
+      {
+        "filename": "OFL.txt",
+        "contents": "Copyright 2020 The Inter Project Authors (https://github.com/rsms/inter)\r\n\r\nThis Font Software is licensed under the SIL Open Font License, Version 1.1.\r\n"
+      },
+      {
+        "filename": "README.txt",
+        "contents": "Inter test fixture. Ignore this file when saving the license.\n"
+      }
+    ],
+    "fileRefs": [
+      {
+        "filename": "static/Inter_18pt-Regular.ttf",
+        "url": "https://fonts.gstatic.com/s/inter/v1/static-Inter_18pt-Regular.ttf"
+      },
+      {
+        "filename": "static/Inter_18pt-SemiBold.ttf",
+        "url": "https://fonts.gstatic.com/s/inter/v1/static-Inter_18pt-SemiBold.ttf"
+      },
+      {
+        "filename": "static/Inter_24pt-Regular.ttf",
+        "url": "https://fonts.gstatic.com/s/inter/v1/static-Inter_24pt-Regular.ttf"
+      },
+      {
+        "filename": "static/Inter_24pt-SemiBold.ttf",
+        "url": "https://fonts.gstatic.com/s/inter/v1/static-Inter_24pt-SemiBold.ttf"
+      },
+      {
+        "filename": "static/Inter_28pt-Regular.ttf",
+        "url": "https://fonts.gstatic.com/s/inter/v1/static-Inter_28pt-Regular.ttf"
+      },
+      {
+        "filename": "static/Inter_28pt-SemiBold.ttf",
+        "url": "https://fonts.gstatic.com/s/inter/v1/static-Inter_28pt-SemiBold.ttf"
+      },
+      {
+        "filename": "Inter-VariableFont_opsz,wght.ttf",
+        "url": "https://fonts.gstatic.com/s/inter/v1/Inter-VariableFont.ttf"
+      },
+      {
+        "filename": "Inter-Italic-VariableFont_opsz,wght.ttf",
+        "url": "https://fonts.gstatic.com/s/inter/v1/Inter-Italic-VariableFont.ttf"
+      }
+    ]
+  }
+}

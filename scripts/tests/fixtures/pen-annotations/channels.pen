@@ -1,0 +1,171 @@
+{
+  "version": "2.21",
+  "children": [
+    {
+      "type": "frame",
+      "id": "til01",
+      "x": 240,
+      "y": 0,
+      "name": "List tile",
+      "reusable": true,
+      "metadata": {
+        "type": "widgettino.component",
+        "id": "list_tile",
+        "dart": "AppListTile"
+      },
+      "width": 358,
+      "height": 72,
+      "fill": "#FFFFFF",
+      "cornerRadius": 16,
+      "gap": 12,
+      "padding": [
+        0,
+        16
+      ],
+      "alignItems": "center",
+      "children": [
+        {
+          "type": "frame",
+          "id": "til02",
+          "name": "Text",
+          "width": "fill_container",
+          "layout": "vertical",
+          "gap": "$--space-xs",
+          "children": [
+            {
+              "type": "text",
+              "id": "til03",
+              "name": "Title",
+              "fill": "$--foreground",
+              "content": "Drink water",
+              "fontFamily": "$--font-secondary",
+              "fontSize": "$--font-size-body",
+              "fontWeight": "600"
+            },
+            {
+              "type": "text",
+              "id": "til04",
+              "name": "Subtitle",
+              "fill": "$--muted-foreground",
+              "content": "12-day streak",
+              "fontFamily": "$--font-secondary",
+              "fontSize": "$--font-size-caption"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "scr10",
+      "x": 0,
+      "y": 200,
+      "name": "Screen/habits_list/filled",
+      "clip": true,
+      "width": 390,
+      "height": 844,
+      "fill": "#F7F6F1",
+      "layout": "vertical",
+      "metadata": {
+        "type": "widgettino.screen",
+        "id": "habits_list",
+        "route": "/habits",
+        "state": "empty"
+      },
+      "context": "widgettino:{\"type\":\"widgettino.screen\",\"id\":\"habits_list\",\"route\":\"/habits\",\"state\":\"filled\"}",
+      "children": [
+        {
+          "type": "ref",
+          "id": "scr11",
+          "ref": "til01",
+          "name": "Habit row",
+          "width": "fill_container",
+          "context": "widgettino:{\"type\":\"widgettino.action\",\"action\":\"navigate\",\"target\":\"habit_detail\",\"event\":\"HabitTapped\"}",
+          "descendants": {
+            "til02": {
+              "context": "widgettino:{\"type\":\"widgettino.action\",\"action\":\"custom\",\"event\":\"HabitChecked\"}"
+            }
+          }
+        },
+        {
+          "type": "frame",
+          "id": "scr12",
+          "name": "Hero",
+          "width": "fill_container",
+          "context": "section",
+          "metadata": {
+            "type": "widgettino.action",
+            "action": "navigate",
+            "target": "/habits/new",
+            "event": "AddHabitTapped"
+          },
+          "children": []
+        },
+        {
+          "type": "frame",
+          "id": "scr13",
+          "name": "Imported button",
+          "context": "button",
+          "children": []
+        },
+        {
+          "type": "context",
+          "id": "scr14",
+          "name": "Design note",
+          "width": 200,
+          "height": 40,
+          "content": "widgettino:{\"type\":\"widgettino.action\",\"action\":\"submit\",\"event\":\"NoteTapped\"}"
+        },
+        {
+          "type": "ref",
+          "id": "scr15",
+          "ref": "til01",
+          "name": "Custom row",
+          "width": "fill_container",
+          "descendants": {
+            "til02": {
+              "type": "frame",
+              "id": "rep01",
+              "name": "Check button",
+              "width": 48,
+              "height": 48,
+              "metadata": {
+                "type": "widgettino.action",
+                "action": "submit",
+                "event": "CheckTapped"
+              },
+              "children": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "scr20",
+      "x": 470,
+      "y": 200,
+      "name": "Screen/habit_create/default",
+      "clip": true,
+      "width": 390,
+      "height": 844,
+      "fill": "#F7F6F1",
+      "layout": "vertical",
+      "children": []
+    },
+    {
+      "type": "frame",
+      "id": "not01",
+      "x": 940,
+      "y": 200,
+      "name": "Notes",
+      "metadata": {
+        "type": "other.note",
+        "id": "x"
+      },
+      "children": []
+    }
+  ],
+  "themes": {},
+  "variables": {}
+}

@@ -1,0 +1,30 @@
+# A design map with the demo's three screens, as design leaves it before implement runs.
+screens:
+  - id: habits_list
+    pen_file: design/app.pen
+    states:
+      loading: hl1
+      empty: hl2
+      filled: hl3
+      error: hl4
+    dart: ""
+    test: ""
+    last_synced: ""
+  - id: habit_detail
+    pen_file: design/app.pen
+    states:
+      default: hd1
+      loading: hd2
+    dart: ""
+    test: ""
+    last_synced: ""
+  - id: habit_create
+    pen_file: design/app.pen
+    states:
+      default: hc1
+      invalid: hc2
+    dart: ""
+    test: ""
+    last_synced: ""
+components: []
+decisions: []

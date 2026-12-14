@@ -1,0 +1,14 @@
+{
+  "version": "2.26",
+  "themes": {},
+  "imports": {},
+  "variables": {},
+  "children": [
+    {
+      "type": "page",
+      "id": "page",
+      "name": "Page 1",
+      "children": []
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+# Widgettino design map: where each screen and component lives in the design file and in the code,
+# and the decisions behind the design.
+# design-screen adds a screen with id, pen_file and states, which maps each state to the node id of
+# its frame, in the order the screen's states are drawn. implement-screen fills in dart and test,
+# adds each component it generates, and sets last_synced, the content hash over the screen's state
+# frames in that order. A value not set yet is "". design writes decisions, one line per design
+# decision with its basis, each starting with the part it decides, system or a screen id; implement
+# carries them into the pull request. Keep this layout:
+#
+# screens:
+#   - id: habits_list
+#     pen_file: design/habits.pen
+#     states:
+#       loading: aB3dE
+#       empty: Fg7hJ
+#       filled: Kl9mN
+#       error: Pq2rS
+#     dart: ""
+#     test: ""
+#     last_synced: ""
+# components:
+#   - id: list_tile
+#     pen_node: tTfbP
+#     dart: ""
+# decisions:
+#   - "system: Colors: primary #3D6B35 and accent #45B036 from the brief. Basis: the brief's Colors"
+#   - "habits_list: Layout: an app bar, then the habit list. Basis: design/references/ref-d2f3f6ecf077.png"
+screens:
+  - id: habits_list
+    pen_file: design/app.pen
+    states:
+      loading: hl1
+      empty: hl2
+      filled: hl3
+      error: hl4
+    dart: ""
+    test: ""
+    last_synced: ""
+  - id: habit_detail
+    pen_file: design/app.pen
+    states:
+      default: hd1
+      loading: hd2
+    dart: ""
+    test: ""
+    last_synced: ""
+components: []
+decisions: []

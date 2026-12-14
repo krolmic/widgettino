@@ -1,0 +1,5 @@
+alpha	command	<target>	Runs alpha. Use when the user says "run alpha" or "alpha please".
+beta	primitive	[--screen <id>]	Builds beta: one screen at a time. Use when the user says "build beta".
+delta			Has no name, no hint and no kind.
+epsilon	primitive	<plan>	Wraps a plain description onto a second line.
+gamma	command		Folds a long description over two lines.

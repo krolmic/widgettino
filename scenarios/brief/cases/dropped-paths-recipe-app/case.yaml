@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: dropped-paths-recipe-app
+expected_outcome: |
+  A pasted image with a source path and a dropped path with an escaped space, both outside the project, are saved to design/references/; font research runs on request and the brief names Google Fonts families; the originals are deleted at the end.

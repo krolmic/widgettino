@@ -1,0 +1,23 @@
+)]}'
+{
+  "family": "Fredoka",
+  "category": "Sans Serif",
+  "languages": [
+    "en_Latn",
+    "de_Latn",
+    "es_Latn",
+    "fr_Latn",
+    "it_Latn",
+    "pt_Latn",
+    "nl_Latn",
+    "sv_Latn",
+    "da_Latn",
+    "nb_Latn",
+    "fi_Latn",
+    "is_Latn",
+    "et_Latn",
+    "he_Hebr",
+    "yi_Hebr"
+  ],
+  "isOpenSource": true
+}

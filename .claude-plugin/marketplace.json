@@ -1,0 +1,17 @@
+{
+  "name": "widgettino",
+  "owner": {
+    "name": "Michał Król",
+    "email": "hello@krolmic.dev"
+  },
+  "metadata": {
+    "description": "Widgettino for Claude Code builds and verifies Flutter screens from pen.dev designs and carries later changes between design and code."
+  },
+  "plugins": [
+    {
+      "name": "widgettino",
+      "source": "./",
+      "description": "Turn a brief into an editable pen.dev design, build and verify Flutter screens, then carry design edits into code or visual code changes back into the design."
+    }
+  ]
+}

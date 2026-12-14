@@ -1,0 +1,26 @@
+# A design map with two screens, as design-screen and implement-screen leave it.
+screens:
+  - id: habits_list
+    pen_file: design/widgettino_demo.pen
+    states:
+      loading: OYmuq
+      empty: Na2YO
+      filled: sfefD
+      error: X1tSZ
+    dart: lib/features/habits/presentation/habits_list_view.dart
+    test: test/features/habits/presentation/habits_list_view_test.dart
+    last_synced: "83c62acfc7daf6bacf67420409acb2028f159e5261aa8445177402dcbeea69e8"
+  - id: habit_detail
+    pen_file: design/widgettino_demo.pen
+    states:
+      default: f7gR8o
+      loading: pnZZs
+    dart: ""
+    test: ""
+    last_synced: ""
+components:
+  - id: list_tile
+    pen_node: Z3OS1z
+    dart: lib/shared/widgets/app_list_tile.dart
+decisions:
+  - "habits_list: Layout: an app bar, then the habit list. Basis: the brief's Key content"

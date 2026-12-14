@@ -1,0 +1,34 @@
+# A design map with two list screens and a detail screen, as design leaves it before animate
+# and implement run.
+screens:
+  - id: brews_list
+    pen_file: design/app.pen
+    states:
+      loading: bl1
+      empty: bl2
+      filled: bl3
+      error: bl4
+    dart: ""
+    test: ""
+    last_synced: ""
+  - id: beans_list
+    pen_file: design/app.pen
+    states:
+      loading: be1
+      empty: be2
+      filled: be3
+      error: be4
+    dart: ""
+    test: ""
+    last_synced: ""
+  - id: brew_detail
+    pen_file: design/app.pen
+    states:
+      default: bd1
+      loading: bd2
+    dart: ""
+    test: ""
+    last_synced: ""
+components: []
+animations: []
+decisions: []

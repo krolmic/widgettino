@@ -1,0 +1,30 @@
+)]}'
+{
+  "zipName": "Plus_Jakarta_Sans.zip",
+  "manifest": {
+    "files": [
+      {
+        "filename": "OFL.txt",
+        "contents": "Copyright 2020 The Plus Jakarta Sans Project Authors (https://github.com/tokotype/PlusJakartaSans)\r\n\r\nThis Font Software is licensed under the SIL Open Font License, Version 1.1.\r\n"
+      },
+      {
+        "filename": "README.txt",
+        "contents": "Plus Jakarta Sans test fixture. Ignore this file when saving the license.\n"
+      }
+    ],
+    "fileRefs": [
+      {
+        "filename": "static/PlusJakartaSans-Regular.ttf",
+        "url": "https://fonts.gstatic.com/s/plusjakartasans/v1/static-PlusJakartaSans-Regular.ttf"
+      },
+      {
+        "filename": "PlusJakartaSans-VariableFont_wght.ttf",
+        "url": "https://fonts.gstatic.com/s/plusjakartasans/v1/PlusJakartaSans-VariableFont.ttf"
+      },
+      {
+        "filename": "PlusJakartaSans-Italic-VariableFont_wght.ttf",
+        "url": "https://fonts.gstatic.com/s/plusjakartasans/v1/PlusJakartaSans-Italic-VariableFont.ttf"
+      }
+    ]
+  }
+}

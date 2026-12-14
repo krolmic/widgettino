@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: demo-brews
+expected_outcome: |
+  On the bloc branch of a private Widgettino test copy, after implement has built the coffee journal and the design changed, with one screen redesigned in Pen.app, one state added through design --screen, one token color changed and one hand edit in a screen's Dart file, sync prints the plan, the user confirms once, and sync edits the theme and the changed screens in place, keeps the hand edit the design does not contradict, verifies every touched screen, commits each part and adds its list to the open pull request as a comment. A second run writes nothing.

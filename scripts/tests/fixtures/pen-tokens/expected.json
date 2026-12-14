@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "colors": {
+    "light": {
+      "accent": "#2F7D5B",
+      "background": "#F7F5F0",
+      "card": "#FFFFFF",
+      "foreground": "#1A1C19",
+      "muted-foreground": "#5C6159CC",
+      "primary": "#2F7D5B",
+      "primary-foreground": "#FFFFFF"
+    },
+    "dark": {
+      "accent": "#6FC79B",
+      "background": "#141613",
+      "card": "#1E211D",
+      "foreground": "#ECEFE9",
+      "muted-foreground": "#A3A89F",
+      "primary": "#6FC79B",
+      "primary-foreground": "#FFFFFF"
+    }
+  },
+  "spacing": {
+    "xs": 4,
+    "m": 12,
+    "l": 16
+  },
+  "radius": {
+    "m": 16,
+    "pill": 999
+  },
+  "font_sizes": {
+    "caption": 12,
+    "label": 14,
+    "body": 16,
+    "title": 22
+  },
+  "fonts": {
+    "heading": {
+      "family": "Fraunces",
+      "weights": [
+        600,
+        700
+      ]
+    },
+    "body": {
+      "family": "Inter",
+      "weights": [
+        400,
+        500,
+        700
+      ]
+    }
+  }
+}

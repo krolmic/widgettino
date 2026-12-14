@@ -1,0 +1,6 @@
+@import url("theme.css");
+@font-face{font-family:"nyt-cheltenham";src:url(a.woff2)}@font-face{font-family:'nyt-franklin';font-weight:700;src:url(b.woff2)}
+h1{font-family:nyt-cheltenham,georgia,serif}.byline{font-family:"nyt-franklin",helvetica,arial,sans-serif}
+.deck{font-family:"nyt-franklin",helvetica,sans-serif !important}
+p{font-family:var(--body-font)}:root{--body-font:"nyt-imperial",georgia,serif;--font-display:swap;--font-size-base:16px}
+code{font-family:monospace}

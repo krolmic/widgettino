@@ -1,0 +1,33 @@
+)]}'
+{
+  "family": "Plus Jakarta Sans",
+  "category": "Sans Serif",
+  "languages": [
+    "en_Latn",
+    "de_Latn",
+    "es_Latn",
+    "fr_Latn",
+    "it_Latn",
+    "pt_Latn",
+    "nl_Latn",
+    "sv_Latn",
+    "da_Latn",
+    "nb_Latn",
+    "fi_Latn",
+    "is_Latn",
+    "et_Latn",
+    "lv_Latn",
+    "lt_Latn",
+    "pl_Latn",
+    "cs_Latn",
+    "sk_Latn",
+    "sl_Latn",
+    "hr_Latn",
+    "hu_Latn",
+    "ro_Latn",
+    "tr_Latn",
+    "sr_Latn",
+    "vi_Latn"
+  ],
+  "isOpenSource": true
+}

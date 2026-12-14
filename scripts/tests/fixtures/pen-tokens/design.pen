@@ -1,0 +1,283 @@
+{
+  "version": "2.21",
+  "children": [
+    {
+      "type": "frame",
+      "id": "btn01",
+      "x": 0,
+      "y": 0,
+      "name": "Button",
+      "reusable": true,
+      "metadata": {
+        "type": "widgettino.component",
+        "id": "button",
+        "dart": "AppButton"
+      },
+      "fill": "$--primary",
+      "cornerRadius": "$--radius-pill",
+      "padding": [
+        "$--space-m",
+        "$--space-l"
+      ],
+      "children": [
+        {
+          "type": "text",
+          "id": "btn02",
+          "name": "Label",
+          "fill": "$--primary-foreground",
+          "content": "Save habit",
+          "fontFamily": "$--font-primary",
+          "fontSize": "$--font-size-label",
+          "fontWeight": "600"
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "crd01",
+      "x": 240,
+      "y": 0,
+      "name": "Card",
+      "reusable": true,
+      "metadata": {
+        "type": "widgettino.component",
+        "id": "card",
+        "dart": "AppCard"
+      },
+      "layout": "vertical",
+      "fill": "$--card",
+      "cornerRadius": "$--radius-m",
+      "children": [
+        {
+          "type": "text",
+          "id": "crd02",
+          "name": "Title",
+          "fill": "$--foreground",
+          "content": "Morning run",
+          "fontFamily": "$--font-primary",
+          "fontSize": "$--font-size-title",
+          "fontWeight": "700"
+        },
+        {
+          "type": "text",
+          "id": "crd03",
+          "name": "Body",
+          "fill": "$--muted-foreground",
+          "content": "12 day streak",
+          "fontFamily": "$--font-secondary",
+          "fontSize": "$--font-size-body",
+          "fontWeight": "normal"
+        },
+        {
+          "type": "text",
+          "id": "crd04",
+          "name": "Caption",
+          "fill": "$--muted-foreground",
+          "content": "Every day",
+          "fontFamily": "$--font-secondary",
+          "fontSize": "$--font-size-caption"
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "scr01",
+      "x": 0,
+      "y": 400,
+      "name": "Screen/habits_list/filled",
+      "width": 390,
+      "height": 844,
+      "fill": "$--background",
+      "layout": "vertical",
+      "children": [
+        {
+          "type": "ref",
+          "id": "scr02",
+          "ref": "crd01",
+          "name": "Habit card",
+          "descendants": {
+            "crd03": {
+              "fontWeight": "500"
+            },
+            "Title": {
+              "content": "Read 10 pages"
+            }
+          }
+        },
+        {
+          "type": "text",
+          "id": "scr03",
+          "name": "Footnote",
+          "fill": "$--muted-foreground",
+          "content": "Synced on this device",
+          "fontFamily": "Inter",
+          "fontSize": 12,
+          "fontWeight": "bold"
+        }
+      ]
+    }
+  ],
+  "themes": {
+    "mode": [
+      "light",
+      "dark"
+    ]
+  },
+  "variables": {
+    "--primary": {
+      "type": "color",
+      "value": [
+        {
+          "value": "#2f7d5b",
+          "theme": {
+            "mode": "light"
+          }
+        },
+        {
+          "value": "#6FC79B",
+          "theme": {
+            "mode": "dark"
+          }
+        }
+      ]
+    },
+    "--primary-foreground": {
+      "type": "color",
+      "value": "#FFF"
+    },
+    "--background": {
+      "type": "color",
+      "value": [
+        {
+          "value": "#F7F5F0",
+          "theme": {
+            "mode": "light"
+          }
+        },
+        {
+          "value": "#141613ff",
+          "theme": {
+            "mode": "dark"
+          }
+        }
+      ]
+    },
+    "--card": {
+      "type": "color",
+      "value": [
+        {
+          "value": "#FFFFFF",
+          "theme": {
+            "mode": "light"
+          }
+        },
+        {
+          "value": "#1E211D",
+          "theme": {
+            "mode": "dark"
+          }
+        }
+      ]
+    },
+    "--foreground": {
+      "type": "color",
+      "value": [
+        {
+          "value": "#1A1C19",
+          "theme": {
+            "mode": "light"
+          }
+        },
+        {
+          "value": "#ECEFE9",
+          "theme": {
+            "mode": "dark"
+          }
+        }
+      ]
+    },
+    "--muted-foreground": {
+      "type": "color",
+      "value": [
+        {
+          "value": "#5C6159CC",
+          "theme": {
+            "mode": "light"
+          }
+        },
+        {
+          "value": "#A3A89F",
+          "theme": {
+            "mode": "dark"
+          }
+        }
+      ]
+    },
+    "--accent": {
+      "type": "color",
+      "value": "$--primary"
+    },
+    "--space-l": {
+      "type": "number",
+      "value": 16
+    },
+    "--space-xs": {
+      "type": "number",
+      "value": 4
+    },
+    "--space-m": {
+      "type": "number",
+      "value": 12
+    },
+    "--radius-pill": {
+      "type": "number",
+      "value": 999
+    },
+    "--radius-m": {
+      "type": "number",
+      "value": [
+        {
+          "value": 16,
+          "theme": {
+            "mode": "light"
+          }
+        },
+        {
+          "value": 16,
+          "theme": {
+            "mode": "dark"
+          }
+        }
+      ]
+    },
+    "--font-size-title": {
+      "type": "number",
+      "value": 22
+    },
+    "--font-size-body": {
+      "type": "number",
+      "value": 16
+    },
+    "--font-size-label": {
+      "type": "number",
+      "value": 14
+    },
+    "--font-size-caption": {
+      "type": "number",
+      "value": 12
+    },
+    "--elevation": {
+      "type": "number",
+      "value": 2
+    },
+    "--font-primary": {
+      "type": "string",
+      "value": "Fraunces"
+    },
+    "--font-secondary": {
+      "type": "string",
+      "value": "Inter"
+    }
+  },
+  "fileToken": "fixture"
+}

@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: demo-brews
+expected_outcome: |
+  On the bloc branch of a private Widgettino test copy of the coffee journal, after sync has carried the last design change into the code, the developer commits four code changes: AppCard gets another radius and a shadow, a color in lib/theme/ changes, a padding in one screen's View changes, and one screen gets a new state in its Cubit, View and golden test. adopt renders the goldens, prints the plan with the four changes and their sources and the states the card explains, the user confirms once, and adopt edits the variables in both modes, the card's node once and the frames of each changed screen, draws the new state's frame and registers it in the design map and the brief, verifies every changed screen against its goldens, commits each part and adds its list to the open pull request as a comment. A following sync and a second adopt write nothing.

@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: demo-greenfield
+expected_outcome: |
+  On a fresh coffee journal scaffold, with no architecture or router package, init asks the greenfield question once, the user picks bloc and go_router, and init writes the config, creates the empty design file at the version Pen.app saves, opens it in Pen.app and reports every tool with its fix.

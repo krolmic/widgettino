@@ -1,0 +1,13 @@
+{
+  "name": "widgettino",
+  "version": "0.3.0",
+  "description": "Turn a brief into an editable pen.dev design, build and verify Flutter screens, then carry design edits into code or visual code changes back into the design.",
+  "author": {
+    "name": "Michał Król",
+    "email": "hello@krolmic.dev"
+  },
+  "homepage": "https://github.com/krolmic/widgettino",
+  "repository": "https://github.com/krolmic/widgettino",
+  "license": "MIT",
+  "keywords": ["flutter", "dart", "pen.dev", "design", "bloc", "go_router"]
+}

@@ -1,0 +1,493 @@
+{
+  "version": "2.21",
+  "children": [
+    {
+      "type": "frame",
+      "id": "btn01",
+      "x": 0,
+      "y": 0,
+      "name": "Button",
+      "reusable": true,
+      "metadata": {
+        "type": "widgettino.component",
+        "id": "button",
+        "dart": "AppButton"
+      },
+      "height": 48,
+      "fill": "$--primary",
+      "cornerRadius": "$--radius-m",
+      "gap": "$--space-s",
+      "padding": [
+        0,
+        "$--space-xl"
+      ],
+      "justifyContent": "center",
+      "alignItems": "center",
+      "children": [
+        {
+          "type": "icon",
+          "id": "btn02",
+          "name": "Icon",
+          "enabled": false,
+          "width": 20,
+          "height": 20,
+          "icon": "plus",
+          "library": "lucide",
+          "fill": "$--primary-foreground"
+        },
+        {
+          "type": "text",
+          "id": "btn03",
+          "name": "Label",
+          "fill": "$--primary-foreground",
+          "content": "Add habit",
+          "fontFamily": "$--font-primary",
+          "fontSize": "$--font-size-label",
+          "fontWeight": "600"
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "bar01",
+      "x": 240,
+      "y": 0,
+      "name": "App bar",
+      "reusable": true,
+      "metadata": {
+        "type": "widgettino.component",
+        "id": "app_bar",
+        "dart": "AppTopBar"
+      },
+      "width": 390,
+      "height": 64,
+      "fill": "$--background",
+      "gap": "$--space-xs",
+      "padding": [
+        0,
+        "$--space-xs"
+      ],
+      "alignItems": "center",
+      "children": [
+        {
+          "type": "frame",
+          "id": "bar02",
+          "name": "Leading",
+          "width": 48,
+          "height": 48,
+          "justifyContent": "center",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "icon",
+              "id": "bar03",
+              "name": "Leading icon",
+              "width": 24,
+              "height": 24,
+              "icon": "arrow-left",
+              "library": "lucide",
+              "fill": "$--foreground"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "id": "bar04",
+          "name": "Title",
+          "width": "fill_container",
+          "textGrowth": "fixed-width",
+          "fill": "$--foreground",
+          "content": "Habits",
+          "fontFamily": "$--font-primary",
+          "fontSize": "$--font-size-title",
+          "fontWeight": "600"
+        },
+        {
+          "type": "frame",
+          "id": "bar05",
+          "name": "Trailing",
+          "width": 48,
+          "height": 48,
+          "justifyContent": "center",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "icon",
+              "id": "bar06",
+              "name": "Trailing icon",
+              "width": 24,
+              "height": 24,
+              "icon": "plus",
+              "library": "lucide",
+              "fill": "$--foreground"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "til01",
+      "x": 710,
+      "y": 0,
+      "name": "List tile",
+      "reusable": true,
+      "metadata": {
+        "type": "widgettino.component",
+        "id": "list_tile",
+        "dart": "AppListTile"
+      },
+      "width": 358,
+      "height": 72,
+      "fill": "$--card",
+      "cornerRadius": "$--radius-l",
+      "gap": "$--space-m",
+      "padding": [
+        0,
+        "$--space-l"
+      ],
+      "alignItems": "center",
+      "children": [
+        {
+          "type": "frame",
+          "id": "til02",
+          "name": "Leading",
+          "width": 40,
+          "height": 40,
+          "fill": "$--muted",
+          "cornerRadius": "$--radius-pill",
+          "justifyContent": "center",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "icon",
+              "id": "til03",
+              "name": "Leading icon",
+              "width": 20,
+              "height": 20,
+              "icon": "droplet",
+              "library": "lucide",
+              "fill": "$--primary"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "til04",
+          "name": "Text",
+          "width": "fill_container",
+          "layout": "vertical",
+          "gap": "$--space-xs",
+          "children": [
+            {
+              "type": "text",
+              "id": "til05",
+              "name": "Title",
+              "fill": "$--foreground",
+              "content": "Drink water",
+              "fontFamily": "$--font-secondary",
+              "fontSize": "$--font-size-body",
+              "fontWeight": "600"
+            },
+            {
+              "type": "text",
+              "id": "til06",
+              "name": "Subtitle",
+              "fill": "$--muted-foreground",
+              "content": "12-day streak",
+              "fontFamily": "$--font-secondary",
+              "fontSize": "$--font-size-caption"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "til07",
+          "name": "Trailing",
+          "width": 48,
+          "height": 48,
+          "justifyContent": "center",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "icon",
+              "id": "til08",
+              "name": "Trailing icon",
+              "width": 24,
+              "height": 24,
+              "icon": "chevron-right",
+              "library": "lucide",
+              "fill": "$--muted-foreground"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "emp01",
+      "x": 1150,
+      "y": 0,
+      "name": "Empty state",
+      "reusable": true,
+      "metadata": {
+        "type": "widgettino.component",
+        "id": "empty_state",
+        "dart": "AppEmptyState"
+      },
+      "width": 358,
+      "layout": "vertical",
+      "gap": "$--space-m",
+      "padding": [
+        "$--space-2xl",
+        "$--space-xl"
+      ],
+      "alignItems": "center",
+      "children": [
+        {
+          "type": "frame",
+          "id": "emp02",
+          "name": "Illustration",
+          "width": 72,
+          "height": 72,
+          "fill": "$--muted",
+          "cornerRadius": "$--radius-pill",
+          "justifyContent": "center",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "icon",
+              "id": "emp03",
+              "name": "Illustration icon",
+              "width": 32,
+              "height": 32,
+              "icon": "sprout",
+              "library": "lucide",
+              "fill": "$--primary"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "id": "emp04",
+          "name": "Title",
+          "width": "fill_container",
+          "textGrowth": "fixed-width",
+          "textAlign": "center",
+          "fill": "$--foreground",
+          "content": "No habits yet",
+          "fontFamily": "$--font-primary",
+          "fontSize": "$--font-size-title",
+          "fontWeight": "600"
+        },
+        {
+          "type": "text",
+          "id": "emp05",
+          "name": "Body",
+          "width": "fill_container",
+          "textGrowth": "fixed-width",
+          "textAlign": "center",
+          "fill": "$--muted-foreground",
+          "content": "Start with one small habit.",
+          "fontFamily": "$--font-secondary",
+          "fontSize": "$--font-size-body"
+        },
+        {
+          "type": "ref",
+          "id": "emp06",
+          "ref": "btn01",
+          "name": "Action"
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "scr10",
+      "x": 0,
+      "y": 200,
+      "name": "Screen/habits_list/error",
+      "clip": true,
+      "width": 390,
+      "height": 844,
+      "fill": "$--background",
+      "layout": "vertical",
+      "metadata": {
+        "type": "widgettino.screen",
+        "id": "habits_list",
+        "route": "/habits",
+        "state": "error"
+      },
+      "children": [
+        {
+          "type": "ref",
+          "id": "scr11",
+          "ref": "bar01",
+          "name": "App bar",
+          "width": "fill_container",
+          "descendants": {
+            "bar02": {
+              "enabled": false
+            },
+            "bar04": {
+              "content": "Today"
+            },
+            "bar05": {
+              "name": "Add habit button",
+              "fill": "$--card",
+              "cornerRadius": "$--radius-pill",
+              "context": "widgettino:{\"type\":\"widgettino.action\",\"action\":\"navigate\",\"target\":\"habit_create\",\"event\":\"AddHabitPressed\"}"
+            }
+          }
+        },
+        {
+          "type": "frame",
+          "id": "scr12",
+          "name": "Content",
+          "width": "fill_container",
+          "height": "fill_container",
+          "layout": "vertical",
+          "gap": "$--space-l",
+          "padding": [
+            0,
+            "$--space-l"
+          ],
+          "children": [
+            {
+              "type": "text",
+              "id": "scr13",
+              "name": "Date",
+              "fill": "$--muted-foreground",
+              "content": "Monday, November 2",
+              "fontFamily": "$--font-secondary",
+              "fontSize": "$--font-size-body"
+            },
+            {
+              "type": "text",
+              "id": "scr14",
+              "name": "Hidden note",
+              "enabled": false,
+              "fill": "$--muted-foreground",
+              "content": "Not shown",
+              "fontFamily": "$--font-secondary",
+              "fontSize": "$--font-size-caption"
+            },
+            {
+              "type": "frame",
+              "id": "scr15",
+              "name": "Habit list",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": "$--space-s",
+              "children": [
+                {
+                  "type": "ref",
+                  "id": "scr16",
+                  "ref": "til01",
+                  "name": "Drink water row",
+                  "width": "fill_container",
+                  "context": "widgettino:{\"type\":\"widgettino.action\",\"action\":\"navigate\",\"target\":\"habit_detail\",\"event\":\"HabitTapped\"}",
+                  "descendants": {
+                    "til03": {
+                      "icon": "droplet"
+                    },
+                    "til05": {
+                      "content": "Drink water"
+                    },
+                    "til06": {
+                      "content": "12-day streak"
+                    },
+                    "til07": {
+                      "type": "frame",
+                      "id": "rep01",
+                      "name": "Check button",
+                      "metadata": {
+                        "type": "widgettino.action",
+                        "action": "custom",
+                        "event": "HabitCheckToggled"
+                      },
+                      "width": 48,
+                      "height": 48,
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "rep02",
+                          "name": "Check circle",
+                          "width": 32,
+                          "height": 32,
+                          "fill": "$--accent",
+                          "cornerRadius": "$--radius-pill",
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon",
+                              "id": "rep03",
+                              "name": "Check icon",
+                              "width": 18,
+                              "height": 18,
+                              "icon": "check",
+                              "library": "lucide",
+                              "fill": "$--accent-foreground"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "type": "ref",
+              "id": "scr17",
+              "ref": "emp01",
+              "name": "Error area",
+              "width": "fill_container",
+              "descendants": {
+                "emp03": {
+                  "icon": "cloud-off",
+                  "fill": "$--destructive"
+                },
+                "emp04": {
+                  "content": "Couldn't load your habits"
+                },
+                "emp05": {
+                  "content": "Try again in a moment."
+                },
+                "emp06": {
+                  "name": "Retry button",
+                  "context": "widgettino:{\"type\":\"widgettino.action\",\"action\":\"custom\",\"event\":\"RetryPressed\"}"
+                },
+                "emp06/btn02": {
+                  "enabled": true,
+                  "icon": "refresh-cw"
+                },
+                "emp06/btn03": {
+                  "content": "Try again"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "themes": {
+    "mode": [
+      "light",
+      "dark"
+    ]
+  },
+  "variables": {
+    "--font-primary": {
+      "type": "string",
+      "value": "Fraunces"
+    },
+    "--font-secondary": {
+      "type": "string",
+      "value": "Inter"
+    }
+  }
+}

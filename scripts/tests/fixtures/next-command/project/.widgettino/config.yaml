@@ -1,0 +1,11 @@
+version: 1
+architecture: bloc
+router: go_router
+design:
+  file: design/app.pen
+  pen_schema_version: "2.21"
+flutter:
+  min_sdk: "3.35.0"
+git:
+  commit_per_task: true
+  open_pr: true

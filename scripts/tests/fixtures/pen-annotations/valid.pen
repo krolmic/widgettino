@@ -1,0 +1,474 @@
+{
+  "version": "2.21",
+  "children": [
+    {
+      "type": "frame",
+      "id": "btn01",
+      "x": 0,
+      "y": 0,
+      "name": "Button",
+      "reusable": true,
+      "metadata": {
+        "type": "widgettino.component",
+        "id": "button",
+        "dart": "AppButton"
+      },
+      "height": 48,
+      "fill": "$--primary",
+      "cornerRadius": "$--radius-pill",
+      "gap": "$--space-s",
+      "padding": [
+        0,
+        "$--space-l"
+      ],
+      "justifyContent": "center",
+      "alignItems": "center",
+      "children": [
+        {
+          "type": "icon",
+          "id": "btn02",
+          "name": "Icon",
+          "width": 20,
+          "height": 20,
+          "icon": "plus",
+          "library": "lucide",
+          "fill": "$--primary-foreground"
+        },
+        {
+          "type": "text",
+          "id": "btn03",
+          "name": "Label",
+          "fill": "$--primary-foreground",
+          "content": "Add habit",
+          "fontFamily": "$--font-primary",
+          "fontSize": "$--font-size-label",
+          "fontWeight": "600"
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "til01",
+      "x": 240,
+      "y": 0,
+      "name": "List tile",
+      "reusable": true,
+      "metadata": {
+        "type": "widgettino.component",
+        "id": "list_tile",
+        "dart": "AppListTile"
+      },
+      "width": 358,
+      "height": 72,
+      "fill": "$--card",
+      "cornerRadius": "$--radius-l",
+      "gap": "$--space-m",
+      "padding": [
+        0,
+        "$--space-l"
+      ],
+      "alignItems": "center",
+      "children": [
+        {
+          "type": "frame",
+          "id": "til02",
+          "name": "Text",
+          "width": "fill_container",
+          "layout": "vertical",
+          "gap": "$--space-xs",
+          "children": [
+            {
+              "type": "text",
+              "id": "til03",
+              "name": "Title",
+              "fill": "$--foreground",
+              "content": "Drink water",
+              "fontFamily": "$--font-secondary",
+              "fontSize": "$--font-size-body",
+              "fontWeight": "600"
+            },
+            {
+              "type": "text",
+              "id": "til04",
+              "name": "Subtitle",
+              "fill": "$--muted-foreground",
+              "content": "12-day streak",
+              "fontFamily": "$--font-secondary",
+              "fontSize": "$--font-size-caption"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "til05",
+          "name": "Trailing",
+          "width": 48,
+          "height": 48,
+          "justifyContent": "center",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "icon",
+              "id": "til06",
+              "name": "Chevron icon",
+              "width": 24,
+              "height": 24,
+              "icon": "chevron-right",
+              "library": "lucide",
+              "fill": "$--muted-foreground"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "scr10",
+      "x": 0,
+      "y": 200,
+      "name": "Screen/habits_list/filled",
+      "clip": true,
+      "width": 390,
+      "height": 844,
+      "fill": "$--background",
+      "layout": "vertical",
+      "metadata": {
+        "type": "widgettino.screen",
+        "id": "habits_list",
+        "route": "/habits",
+        "state": "filled"
+      },
+      "children": [
+        {
+          "type": "frame",
+          "id": "scr11",
+          "name": "Content",
+          "width": "fill_container",
+          "height": "fill_container",
+          "layout": "vertical",
+          "gap": "$--space-m",
+          "padding": [
+            0,
+            "$--space-l"
+          ],
+          "children": [
+            {
+              "type": "text",
+              "id": "scr12",
+              "name": "Title",
+              "fill": "$--foreground",
+              "content": "Today",
+              "fontFamily": "$--font-primary",
+              "fontSize": "$--font-size-title",
+              "fontWeight": "500"
+            },
+            {
+              "type": "ref",
+              "id": "scr13",
+              "ref": "til01",
+              "name": "Habit row",
+              "width": "fill_container",
+              "context": "widgettino:{\"type\":\"widgettino.action\",\"action\":\"navigate\",\"target\":\"habit_detail\",\"event\":\"HabitTapped\"}",
+              "descendants": {
+                "til03": {
+                  "content": "Read 10 pages"
+                },
+                "til04": {
+                  "content": "3-day streak"
+                }
+              }
+            },
+            {
+              "type": "ref",
+              "id": "scr14",
+              "ref": "btn01",
+              "name": "Add button",
+              "context": "widgettino:{\"type\":\"widgettino.action\",\"action\":\"navigate\",\"target\":\"/habits/new\",\"event\":\"AddHabitTapped\"}"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "scr20",
+      "x": 470,
+      "y": 200,
+      "name": "Screen/habits_list/empty",
+      "clip": true,
+      "width": 390,
+      "height": 844,
+      "fill": "$--background",
+      "layout": "vertical",
+      "metadata": {
+        "type": "widgettino.screen",
+        "id": "habits_list",
+        "route": "/habits",
+        "state": "empty"
+      },
+      "children": [
+        {
+          "type": "frame",
+          "id": "scr21",
+          "name": "Content",
+          "width": "fill_container",
+          "height": "fill_container",
+          "layout": "vertical",
+          "gap": "$--space-m",
+          "padding": [
+            0,
+            "$--space-l"
+          ],
+          "children": [
+            {
+              "type": "text",
+              "id": "scr22",
+              "name": "Title",
+              "fill": "$--foreground",
+              "content": "No habits yet",
+              "fontFamily": "$--font-primary",
+              "fontSize": "$--font-size-title",
+              "fontWeight": "500"
+            },
+            {
+              "type": "ref",
+              "id": "scr23",
+              "ref": "btn01",
+              "name": "Add button",
+              "context": "widgettino:{\"type\":\"widgettino.action\",\"action\":\"navigate\",\"target\":\"habit_create\",\"event\":\"AddHabitTapped\"}"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "scr30",
+      "x": 940,
+      "y": 200,
+      "name": "Screen/habit_detail/default",
+      "clip": true,
+      "width": 390,
+      "height": 844,
+      "fill": "$--background",
+      "layout": "vertical",
+      "metadata": {
+        "type": "widgettino.screen",
+        "id": "habit_detail",
+        "route": "/habits/:id",
+        "state": "default"
+      },
+      "children": [
+        {
+          "type": "frame",
+          "id": "scr31",
+          "name": "Content",
+          "width": "fill_container",
+          "height": "fill_container",
+          "layout": "vertical",
+          "gap": "$--space-m",
+          "padding": [
+            0,
+            "$--space-l"
+          ],
+          "children": [
+            {
+              "type": "frame",
+              "id": "scr32",
+              "name": "Back button",
+              "width": 48,
+              "height": 48,
+              "justifyContent": "center",
+              "alignItems": "center",
+              "metadata": {
+                "type": "widgettino.action",
+                "action": "back",
+                "event": "BackTapped"
+              },
+              "children": [
+                {
+                  "type": "icon",
+                  "id": "scr33",
+                  "name": "Back icon",
+                  "width": 24,
+                  "height": 24,
+                  "icon": "arrow-left",
+                  "library": "lucide",
+                  "fill": "$--foreground"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "id": "scr34",
+              "name": "Title",
+              "fill": "$--foreground",
+              "content": "Drink water",
+              "fontFamily": "$--font-primary",
+              "fontSize": "$--font-size-title",
+              "fontWeight": "500"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "themes": {
+    "mode": [
+      "light",
+      "dark"
+    ]
+  },
+  "variables": {
+    "--background": {
+      "type": "color",
+      "value": [
+        {
+          "value": "#F7F6F1",
+          "theme": {
+            "mode": "light"
+          }
+        },
+        {
+          "value": "#141713",
+          "theme": {
+            "mode": "dark"
+          }
+        }
+      ]
+    },
+    "--foreground": {
+      "type": "color",
+      "value": [
+        {
+          "value": "#1E241C",
+          "theme": {
+            "mode": "light"
+          }
+        },
+        {
+          "value": "#EEF0EA",
+          "theme": {
+            "mode": "dark"
+          }
+        }
+      ]
+    },
+    "--card": {
+      "type": "color",
+      "value": [
+        {
+          "value": "#FFFFFF",
+          "theme": {
+            "mode": "light"
+          }
+        },
+        {
+          "value": "#1E231D",
+          "theme": {
+            "mode": "dark"
+          }
+        }
+      ]
+    },
+    "--muted-foreground": {
+      "type": "color",
+      "value": [
+        {
+          "value": "#5F6B5B",
+          "theme": {
+            "mode": "light"
+          }
+        },
+        {
+          "value": "#A9B3A4",
+          "theme": {
+            "mode": "dark"
+          }
+        }
+      ]
+    },
+    "--primary": {
+      "type": "color",
+      "value": [
+        {
+          "value": "#3D6B35",
+          "theme": {
+            "mode": "light"
+          }
+        },
+        {
+          "value": "#8BC17F",
+          "theme": {
+            "mode": "dark"
+          }
+        }
+      ]
+    },
+    "--primary-foreground": {
+      "type": "color",
+      "value": [
+        {
+          "value": "#FFFFFF",
+          "theme": {
+            "mode": "light"
+          }
+        },
+        {
+          "value": "#10200D",
+          "theme": {
+            "mode": "dark"
+          }
+        }
+      ]
+    },
+    "--space-xs": {
+      "type": "number",
+      "value": 4
+    },
+    "--space-s": {
+      "type": "number",
+      "value": 8
+    },
+    "--space-m": {
+      "type": "number",
+      "value": 12
+    },
+    "--space-l": {
+      "type": "number",
+      "value": 16
+    },
+    "--radius-l": {
+      "type": "number",
+      "value": 16
+    },
+    "--radius-pill": {
+      "type": "number",
+      "value": 999
+    },
+    "--font-size-caption": {
+      "type": "number",
+      "value": 13
+    },
+    "--font-size-label": {
+      "type": "number",
+      "value": 14
+    },
+    "--font-size-body": {
+      "type": "number",
+      "value": 16
+    },
+    "--font-size-title": {
+      "type": "number",
+      "value": 22
+    },
+    "--font-primary": {
+      "type": "string",
+      "value": "Fraunces"
+    },
+    "--font-secondary": {
+      "type": "string",
+      "value": "Inter"
+    }
+  }
+}
