@@ -33,6 +33,8 @@ project() {
   local dir="$TMP/$1" task
   cp -R "$FIXTURES/project" "$dir"
   git -C "$dir" init -q
+  # A background repack can change .git while the read-only test copies it.
+  git -C "$dir" config maintenance.auto false
   save "$dir" 'chore: scaffold'
   for task in 'data contract' theme 'component card' 'component badge' 'screen brews_list' 'screen brew_detail'; do
     commit "$dir" "feat(brews): $task"
@@ -377,7 +379,7 @@ printf '// radius 24\n' >> "$dir/lib/shared/widgets/app_card.dart"
 save "$dir" 'style: rounder cards'
 cp "$AFTER" "$dir/$GOLDENS/brews_list/filled.png"
 edit "$dir" 'node("crd01")["cornerRadius"] = 16'
-cp -R "$dir" "$TMP/read-only-before"
+cp -R "$dir" "$TMP/read-only-before" || exit 1
 first="$("$SCRIPT" "$dir")"
 assert_eq "a second run prints the same lines" "$first" "$("$SCRIPT" "$dir")"
 assert_eq "no run changes a file of the project or its repository" "" "$(diff -r "$TMP/read-only-before" "$dir")"

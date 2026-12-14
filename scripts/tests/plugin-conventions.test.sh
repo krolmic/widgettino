@@ -361,8 +361,11 @@ assert_eq "the line that opens sync-screen says what its paths stand for" yes \
   "$(grep -F 'skills/sync-screen/SKILL.md` with Read' "$ROOT/skills/sync/SKILL.md" | grep -qF 'CLAUDE_SKILL_DIR as `${CLAUDE_PLUGIN_ROOT}/skills/sync-screen`' && echo yes || echo no)"
 assert_eq "sync never names a primitive by its slash command" no \
   "$(grep -qE '/widgettino:(sync-screen|implement-screen|verify-screen)' "$ROOT/skills/sync/SKILL.md" && echo yes || echo no)"
-assert_eq "no shipped file says that sync is not in this version" "" \
-  "$(cd "$ROOT" && git ls-files -co --exclude-standard -- skills scripts references templates agents profiles scenarios README.md GLOSSARY.md docs/animate docs/implement docs/design | xargs grep -lF 'sync is not in this version' 2>/dev/null | grep -v 'plugin-conventions.test.sh')"
+# Installed plugins have no .git directory. Only exit 1 means no matches.
+assert_status "no shipped file says that sync is not in this version" 1 \
+  git -C "$ROOT" grep --no-index --exclude-standard -qF 'sync is not in this version' -- \
+    skills scripts references templates agents profiles scenarios README.md GLOSSARY.md \
+    docs/animate docs/implement docs/design ':!scripts/tests/plugin-conventions.test.sh'
 assert_eq "the README lists sync in the loop" yes "$(holds README.md '| `/widgettino:sync` |')"
 assert_eq "the README no longer calls the design-to-code command update" no "$(holds README.md 'An `update` command')"
 assert_eq "implement-screen names sync as the fix for changed frames" yes \
